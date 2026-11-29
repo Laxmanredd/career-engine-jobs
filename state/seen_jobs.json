@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-11-28T03:31:35",
+  "updated": "2026-11-29T03:31:49",
   "entries": {
     "017c040d9761ad9d21081b1b": {},
     "03142fe3103fafe884e5ef45": {},
@@ -341,8 +341,8 @@
       ]
     },
     "fp:3c7bc629ae5a7c84": {
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-10-29",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
       "company": "notion",
       "role": "Software Engineer, Growth (Early Career)",
       "job_id": "96eb0e145631303f69a9e608",
@@ -408,16 +408,6 @@
       "job_id": "cb12257add22822ac4eb1f6c",
       "sources": [
         "hn_whos_hiring"
-      ]
-    },
-    "fp:44136a8172fb3af6": {
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-10-29",
-      "company": "Evlo AI",
-      "role": "Business Data Analyst",
-      "job_id": "49d5f14974cc6fce211ee20f",
-      "sources": [
-        "linkedin"
       ]
     },
     "fp:450bfc2014311c36": {
@@ -940,6 +930,16 @@
         "lever"
       ]
     },
+    "fp:9069713209e867a4": {
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "company": "JPMorganChase",
+      "role": "Software Engineer III ( Java, AWS, SQL)",
+      "job_id": "1e2196755b7ef60f35e3db7c",
+      "sources": [
+        "linkedin"
+      ]
+    },
     "fp:9121b62a368cf786": {
       "first_seen": "2026-11-04",
       "last_seen": "2026-11-04",
@@ -1178,16 +1178,6 @@
       "job_id": "67b93c05635ab94fcfef76d5",
       "sources": [
         "ashby"
-      ]
-    },
-    "fp:a7a9316fe412a1b3": {
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-10-29",
-      "company": "Stealth Startup",
-      "role": "Founding Machine Learning Engineer",
-      "job_id": "e5d63619be4f6e0c6c2a1f2d",
-      "sources": [
-        "linkedin"
       ]
     },
     "fp:a92de8b15e18e73a": {
