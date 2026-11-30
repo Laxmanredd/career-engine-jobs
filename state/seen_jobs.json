@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-11-29T03:31:49",
+  "updated": "2026-11-30T03:31:53",
   "entries": {
     "017c040d9761ad9d21081b1b": {},
     "03142fe3103fafe884e5ef45": {},
@@ -298,6 +298,16 @@
       "job_id": "d2854ff4c46ee194af89169b",
       "sources": [
         "hn_whos_hiring"
+      ]
+    },
+    "fp:34ea06514545883c": {
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "company": "Owen Thomas | B Corp\u2122",
+      "role": "Founding AI Engineer - Python, LLM's, Model Fine-Tuning & Evaluation | DeepTech \u00d7 Enterprise SaaS Start-up | Circa \u00a3150k Base, 1-2% equity | London, Hybrid (Flexible)",
+      "job_id": "0399920002b5db346c2ab2da",
+      "sources": [
+        "linkedin"
       ]
     },
     "fp:34ffe54db045fad3": {
@@ -891,8 +901,8 @@
       ]
     },
     "fp:8bb54eab54780267": {
-      "first_seen": "2026-10-30",
-      "last_seen": "2026-10-30",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
       "company": "Bridgestone Americas",
       "role": "Data Analyst - NMFC",
       "job_id": "17d2765a7ee1e97cb6e03059",
@@ -1150,6 +1160,16 @@
         "linkedin"
       ]
     },
+    "fp:a59a4a3c20a6bc3e": {
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "company": "Wipro",
+      "role": "DATA ANALYST L3",
+      "job_id": "9b7832abebbb2eeb155b0b55",
+      "sources": [
+        "linkedin"
+      ]
+    },
     "fp:a640befe2db248c1": {
       "first_seen": "2026-11-11",
       "last_seen": "2026-11-11",
@@ -1171,8 +1191,8 @@
       ]
     },
     "fp:a76fa6c8b5169c71": {
-      "first_seen": "2026-10-30",
-      "last_seen": "2026-10-30",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
       "company": "notion",
       "role": "Business Systems Engineer",
       "job_id": "67b93c05635ab94fcfef76d5",
@@ -1370,16 +1390,6 @@
         "hn_whos_hiring"
       ]
     },
-    "fp:c3fcdf9e6d93e9d8": {
-      "first_seen": "2026-10-30",
-      "last_seen": "2026-10-30",
-      "company": "TomTom",
-      "role": "Data Scientist - II ( 3- 5 Yrs, Databricks, Pyspark, Statistical Analysis, ML, DL)",
-      "job_id": "f24cd1c70bed69efc257c771",
-      "sources": [
-        "linkedin"
-      ]
-    },
     "fp:c5a139614700d8b4": {
       "first_seen": "2026-11-12",
       "last_seen": "2026-11-12",
@@ -1440,6 +1450,16 @@
         "hn_whos_hiring"
       ]
     },
+    "fp:d7d12b45bd712c72": {
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "company": "UST",
+      "role": "Tester III - Software Testing (SDET - Python, Playwright Automation)",
+      "job_id": "193cc1de47e1c9f93505456f",
+      "sources": [
+        "linkedin"
+      ]
+    },
     "fp:d82db9ca6f8014ff": {
       "first_seen": "2026-11-26",
       "last_seen": "2026-11-26",
@@ -1486,6 +1506,16 @@
       "company": "HP",
       "role": "Machine Learning Engineer",
       "job_id": "70a9ca126371da3a1932857c",
+      "sources": [
+        "linkedin"
+      ]
+    },
+    "fp:dd11a30a4fda99a1": {
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "company": "NuPlay AI",
+      "role": "Machine Learning Engineer",
+      "job_id": "bdc4e853542a7d105e0a5524",
       "sources": [
         "linkedin"
       ]
@@ -1556,16 +1586,6 @@
       "company": "TerraTern",
       "role": "Data Analyst",
       "job_id": "14b4a1abf5400576f2c5b271",
-      "sources": [
-        "linkedin"
-      ]
-    },
-    "fp:f016e651fbac0ce9": {
-      "first_seen": "2026-10-30",
-      "last_seen": "2026-10-30",
-      "company": "Global Payments Inc.",
-      "role": "Automation Test Engineer - Java, Selenium, BDD, Cucumber - 7-10 Years - Pune",
-      "job_id": "454feb5737a8b6b547a19a31",
       "sources": [
         "linkedin"
       ]
