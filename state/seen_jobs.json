@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-11-30T03:31:53",
+  "updated": "2026-12-01T03:31:50",
   "entries": {
     "017c040d9761ad9d21081b1b": {},
     "03142fe3103fafe884e5ef45": {},
@@ -200,6 +200,16 @@
         "hn_whos_hiring"
       ]
     },
+    "fp:1da1623c3f99d096": {
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "company": "Evlo AI",
+      "role": "Business Data Analyst",
+      "job_id": "bead63a0e4aac91ca22a02aa",
+      "sources": [
+        "linkedin"
+      ]
+    },
     "fp:1f432f5f44266ac9": {
       "first_seen": "2026-11-14",
       "last_seen": "2026-11-14",
@@ -288,6 +298,16 @@
       "job_id": "05f6f83c350279f1bea60737",
       "sources": [
         "greenhouse"
+      ]
+    },
+    "fp:330641448f465cf0": {
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "company": "Evlo AI",
+      "role": "Data Analyst",
+      "job_id": "77cf52bf2beac0b99cdb575f",
+      "sources": [
+        "linkedin"
       ]
     },
     "fp:34aed708a96b3164": {
@@ -1566,16 +1586,6 @@
       "company": "LodgIQ",
       "role": "Machine Learning Engineer",
       "job_id": "f78e35218ae4c87d7b2633d5",
-      "sources": [
-        "linkedin"
-      ]
-    },
-    "fp:eb6009a8897e4ad4": {
-      "first_seen": "2026-10-31",
-      "last_seen": "2026-10-31",
-      "company": "Heads Up For Tails",
-      "role": "Jr Data Analyst",
-      "job_id": "58db2f457c005bb446366c19",
       "sources": [
         "linkedin"
       ]
