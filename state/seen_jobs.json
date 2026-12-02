@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-01T03:31:50",
+  "updated": "2026-12-02T03:31:50",
   "entries": {
     "017c040d9761ad9d21081b1b": {},
     "03142fe3103fafe884e5ef45": {},
@@ -56,6 +56,16 @@
       "company": "Radar Labs",
       "role": "Software Engineers (SRE, ML, backend, full-stack, mobile, security, QA)",
       "job_id": "f23eba9f732e63555d92eb85",
+      "sources": [
+        "hn_whos_hiring"
+      ]
+    },
+    "fp:0335abfab377c263": {
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "company": "Middesk",
+      "role": "Unknown role",
+      "job_id": "c19ce4d79590ac5a90353fd8",
       "sources": [
         "hn_whos_hiring"
       ]
@@ -160,6 +170,16 @@
         "hn_whos_hiring"
       ]
     },
+    "fp:170139cdb2ce89ab": {
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "company": "Covenant Biosciences",
+      "role": "Founding ML & computational leads",
+      "job_id": "8a465b9404f0e1336151659f",
+      "sources": [
+        "hn_whos_hiring"
+      ]
+    },
     "fp:18ea245d63a533a5": {
       "first_seen": "2026-11-03",
       "last_seen": "2026-11-03",
@@ -176,6 +196,16 @@
       "company": "University of Cambridge, University of Manchester",
       "role": "PhD in AI / Earth Observation / Environmental Science",
       "job_id": "8d114048d1b7c9bdd50a50c2",
+      "sources": [
+        "hn_whos_hiring"
+      ]
+    },
+    "fp:1c1e75549515bbb9": {
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "company": "Tasig",
+      "role": "Founding engineer, as an owner",
+      "job_id": "4d5a8fd7248bd10f0c14a4e3",
       "sources": [
         "hn_whos_hiring"
       ]
@@ -590,6 +620,16 @@
         "hn_whos_hiring"
       ]
     },
+    "fp:5e29855282f4dc71": {
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "company": "Mastra YC'25",
+      "role": "AI Engineer",
+      "job_id": "e8fad957ec35313c2ab06c1f",
+      "sources": [
+        "hn_whos_hiring"
+      ]
+    },
     "fp:5e3b4ec448bf6628": {
       "first_seen": "2026-11-02",
       "last_seen": "2026-11-02",
@@ -900,6 +940,16 @@
         "hn_whos_hiring"
       ]
     },
+    "fp:846d754fa3ead63b": {
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "company": "parallelwireless",
+      "role": "RF Engineer",
+      "job_id": "ad0bc46edebcde443b2ff0aa",
+      "sources": [
+        "lever"
+      ]
+    },
     "fp:853c51e0ee0c8114": {
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-24",
@@ -980,6 +1030,16 @@
         "linkedin"
       ]
     },
+    "fp:9283828754100f6f": {
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "company": "Mary & Pip",
+      "role": "Full-Stack Software Engineer",
+      "job_id": "824b1e8678f0d22ffcc00ccd",
+      "sources": [
+        "hn_whos_hiring"
+      ]
+    },
     "fp:9453fbd6e343fe70": {
       "first_seen": "2026-11-02",
       "last_seen": "2026-11-02",
@@ -1050,6 +1110,16 @@
         "ashby"
       ]
     },
+    "fp:98d70a75d18daff0": {
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "company": "Baton",
+      "role": "San Francisco, CA (Hybrid)",
+      "job_id": "9a94d6665007cf870a03a094",
+      "sources": [
+        "hn_whos_hiring"
+      ]
+    },
     "fp:999a5b85f8ef3109": {
       "first_seen": "2026-11-02",
       "last_seen": "2026-11-02",
@@ -1088,16 +1158,6 @@
       "job_id": "998fac1380bb50c263c0a15e",
       "sources": [
         "hn_whos_hiring"
-      ]
-    },
-    "fp:9e96eaf2f70422e4": {
-      "first_seen": "2026-11-01",
-      "last_seen": "2026-11-01",
-      "company": "Alex AI",
-      "role": "Data Analyst Junior",
-      "job_id": "e919d653f97998ffdb447376",
-      "sources": [
-        "linkedin"
       ]
     },
     "fp:9f4a1914e178be18": {
@@ -1218,6 +1278,16 @@
       "job_id": "67b93c05635ab94fcfef76d5",
       "sources": [
         "ashby"
+      ]
+    },
+    "fp:a77bf8b9e170b737": {
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "company": "Lyra",
+      "role": "Unknown role",
+      "job_id": "e68f834d47abb28b66c5c40c",
+      "sources": [
+        "hn_whos_hiring"
       ]
     },
     "fp:a92de8b15e18e73a": {
@@ -1370,6 +1440,16 @@
         "linkedin"
       ]
     },
+    "fp:bf18bd64e3c616df": {
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "company": "Wipro",
+      "role": "DATA ANALYST",
+      "job_id": "468b2c19071cdf96782ee0ef",
+      "sources": [
+        "linkedin"
+      ]
+    },
     "fp:c0a3a42dccd7d5c3": {
       "first_seen": "2026-11-03",
       "last_seen": "2026-11-03",
@@ -1426,6 +1506,16 @@
       "company": "OpenSanctions",
       "role": "Product Engineer",
       "job_id": "5f9a7d5fa722c6d270c23eae",
+      "sources": [
+        "hn_whos_hiring"
+      ]
+    },
+    "fp:ce6aaeb2127226ee": {
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "company": "We The Flywheel",
+      "role": "Agentic QA Engineer",
+      "job_id": "b84ea8bddd09f2dc60114257",
       "sources": [
         "hn_whos_hiring"
       ]
