@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-02T03:31:50",
+  "updated": "2026-12-03T03:31:51",
   "entries": {
     "017c040d9761ad9d21081b1b": {},
     "03142fe3103fafe884e5ef45": {},
@@ -30,14 +30,14 @@
     "d2b91a167b1eb709e5b0098c": {},
     "ebb28f4eddb5589a9f51c7f8": {},
     "f9a06c9713f2cfa44f9ba8c2": {},
-    "fp:00fa4ca31813d5ec": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "scaleai",
-      "role": "Machine Learning Fellow - Human Frontier Collective (Canada)",
-      "job_id": "9f202b812e6c92b353ef4f37",
+    "fp:00742738b4a97b9f": {
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "company": "Tuneping",
+      "role": "Growth hackers / affiliates (commission only)",
+      "job_id": "0d4a3431dd3cab1f860eebf7",
       "sources": [
-        "greenhouse"
+        "hn_whos_hiring"
       ]
     },
     "fp:013b3e560080383f": {
@@ -70,16 +70,6 @@
         "hn_whos_hiring"
       ]
     },
-    "fp:03b5041289bcc041": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "Shield AI",
-      "role": "GenAI Tooling & DevEx",
-      "job_id": "ca0a65a5f29429bf7496727c",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
     "fp:0613abd3f72c6c07": {
       "first_seen": "2026-11-07",
       "last_seen": "2026-11-07",
@@ -91,23 +81,23 @@
       ]
     },
     "fp:06391fd40475390f": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
       "company": "Sumble",
       "role": "Unknown role",
-      "job_id": "735f5f9f35d891e456d7db86",
+      "job_id": "2d7988616f74717535570648",
       "sources": [
         "hn_whos_hiring"
       ]
     },
-    "fp:098dfb8b187dc8c6": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "cursor",
-      "role": "GTM Applications Engineer",
-      "job_id": "e3c0fcbbb50902bc85dd099d",
+    "fp:0a04f452d8db74b2": {
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "company": "Scorecard",
+      "role": "Founding Software Engineer, Research Engineer",
+      "job_id": "29473cfba7565d1535efb187",
       "sources": [
-        "ashby"
+        "hn_whos_hiring"
       ]
     },
     "fp:0c08fbf8d98c1836": {
@@ -251,11 +241,11 @@
       ]
     },
     "fp:20870df9b067c0bd": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
       "company": "MONUMENTAL",
       "role": "Amsterdam, The Netherlands",
-      "job_id": "dc96625f884acce3ee5a9acc",
+      "job_id": "3707b319377a16af3d8b28d7",
       "sources": [
         "hn_whos_hiring"
       ]
@@ -301,11 +291,11 @@
       ]
     },
     "fp:2d8103cd6696ab55": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
       "company": "SwingVision",
       "role": "Berkeley, CA",
-      "job_id": "2740689f03de67b8621e927b",
+      "job_id": "e28fa4ac269544d098a5e59e",
       "sources": [
         "hn_whos_hiring"
       ]
@@ -318,16 +308,6 @@
       "job_id": "fdef820c3337c95a416bb560",
       "sources": [
         "linkedin"
-      ]
-    },
-    "fp:3118ac7504c91a79": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "scaleai",
-      "role": "Machine Learning Fellow - Human Frontier Collective (UK)",
-      "job_id": "05f6f83c350279f1bea60737",
-      "sources": [
-        "greenhouse"
       ]
     },
     "fp:330641448f465cf0": {
@@ -411,8 +391,8 @@
       ]
     },
     "fp:3ce6a5a1a874fca5": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
       "company": "matchgroup",
       "role": "Product Data Analyst",
       "job_id": "d2fa955721d1ab3c55d9e237",
@@ -428,16 +408,6 @@
       "job_id": "fbd89b2f982feadedb76a7e0",
       "sources": [
         "linkedin"
-      ]
-    },
-    "fp:3ebf767671e27f01": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "Hestus",
-      "role": "Machine Learning Engineer (Python, ML)",
-      "job_id": "8d8e3c91a4a76e7781dc34c3",
-      "sources": [
-        "hn_whos_hiring"
       ]
     },
     "fp:40a5ef906b340fb4": {
@@ -510,26 +480,6 @@
         "hn_whos_hiring"
       ]
     },
-    "fp:4eab2869bb49be3c": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "Datamint",
-      "role": "Rust Systems Engineer, Browser Security",
-      "job_id": "b7ee90a29fc52f898d95abc8",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
-    "fp:4f7b3300e1c8f463": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "perplexity",
-      "role": "Internship - Machine Learning Research Engineer",
-      "job_id": "caecb230f168a36b54dd86b4",
-      "sources": [
-        "ashby"
-      ]
-    },
     "fp:52906c129c6935b8": {
       "first_seen": "2026-11-12",
       "last_seen": "2026-11-12",
@@ -538,16 +488,6 @@
       "job_id": "f040a95497a3bf7dd87a326d",
       "sources": [
         "ashby"
-      ]
-    },
-    "fp:5342051a9c8c2766": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "Sheer Health",
-      "role": "New York, NY",
-      "job_id": "90758dc3294fe3cdf01c36cf",
-      "sources": [
-        "hn_whos_hiring"
       ]
     },
     "fp:539037297fa3989d": {
@@ -630,16 +570,6 @@
         "hn_whos_hiring"
       ]
     },
-    "fp:5e3b4ec448bf6628": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "PrairieLearn",
-      "role": "Unknown role",
-      "job_id": "01d17491c58c9f45cf1386dd",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
     "fp:5fcf47338dcf04f0": {
       "first_seen": "2026-11-03",
       "last_seen": "2026-11-03",
@@ -670,32 +600,12 @@
         "hn_whos_hiring"
       ]
     },
-    "fp:62751d99080ebea5": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "City Detect",
-      "role": "Full Stack Product Engineer (Design & Geospatial)",
-      "job_id": "b1e0bb4d8bc78d8f2333a929",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
     "fp:6499e32d53d29239": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
       "company": "notion",
       "role": "Software Engineer, Early Career (AI)",
       "job_id": "d866f2dde4de239f16b4b7ef",
-      "sources": [
-        "ashby"
-      ]
-    },
-    "fp:6655e7520c5dd2c9": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "notion",
-      "role": "Software Engineer Intern (Winter 2027)",
-      "job_id": "50e8011ae0cbfd836e17bca8",
       "sources": [
         "ashby"
       ]
@@ -720,16 +630,6 @@
         "ashby"
       ]
     },
-    "fp:6a155830e94bbef2": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "Curai",
-      "role": "Remote (US)",
-      "job_id": "29baab85ad1902e8d79e97a5",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
     "fp:6a405f92fbfcb929": {
       "first_seen": "2026-11-19",
       "last_seen": "2026-11-19",
@@ -750,16 +650,6 @@
         "hn_whos_hiring"
       ]
     },
-    "fp:6fdcdd64e4b04553": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "matchgroup",
-      "role": "Software Engineer, iOS",
-      "job_id": "586b8b13cb63c0e337076b81",
-      "sources": [
-        "lever"
-      ]
-    },
     "fp:74bc44b3e9ec466d": {
       "first_seen": "2026-11-21",
       "last_seen": "2026-11-21",
@@ -778,16 +668,6 @@
       "job_id": "3c82e23bfbc77dbedbcfdee6",
       "sources": [
         "linkedin"
-      ]
-    },
-    "fp:76c2e0d9d73a428c": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "Unknown",
-      "role": "Multiple Engineering + Product Roles",
-      "job_id": "42f5ed9461f1de11f0c0f8ba",
-      "sources": [
-        "hn_whos_hiring"
       ]
     },
     "fp:76fedf61c0f2b29c": {
@@ -828,16 +708,6 @@
       "job_id": "1703e8e158a010822ba62097",
       "sources": [
         "lever"
-      ]
-    },
-    "fp:7a8a8f0b7798e1b1": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "QUOBYTE",
-      "role": "Santa Clara, CA and Berlin, Germany",
-      "job_id": "f7b3e14d69f9e89dc272b9dd",
-      "sources": [
-        "hn_whos_hiring"
       ]
     },
     "fp:7ae2a22631cc6c53": {
@@ -970,6 +840,16 @@
         "greenhouse"
       ]
     },
+    "fp:89ac9bc1100aedcc": {
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "company": "Desana",
+      "role": "Intermediate Software Developer, Business Ops Automation",
+      "job_id": "6b660d5b4f43db2daec72bb3",
+      "sources": [
+        "hn_whos_hiring"
+      ]
+    },
     "fp:8bb54eab54780267": {
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
@@ -980,9 +860,19 @@
         "linkedin"
       ]
     },
+    "fp:8c521b2ac41446e6": {
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "company": "Small company",
+      "role": "Seattle, LA",
+      "job_id": "6b955dccba32b1215a15b484",
+      "sources": [
+        "hn_whos_hiring"
+      ]
+    },
     "fp:8cec44763c42315a": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
       "company": "notion",
       "role": "Software Engineer Intern (Summer 2027)",
       "job_id": "a0ac6f46d6e94f5d8bea9dcc",
@@ -1040,29 +930,9 @@
         "hn_whos_hiring"
       ]
     },
-    "fp:9453fbd6e343fe70": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "notion",
-      "role": "Data Scientist, Growth",
-      "job_id": "044e28fdd3b9d9ba6759c982",
-      "sources": [
-        "ashby"
-      ]
-    },
-    "fp:94a0c3f87e37e252": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "Albs",
-      "role": "Freiburg, Germany",
-      "job_id": "40466755e79566a8234761f2",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
     "fp:94aa98038cc7629c": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
       "company": "matchgroup",
       "role": "Back-end Engineer, Trust & Safety (Go)",
       "job_id": "cf6961e821acc2a384b705e2",
@@ -1100,16 +970,6 @@
         "hn_whos_hiring"
       ]
     },
-    "fp:989d5af672943747": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "cursor",
-      "role": "Software Engineer, Bugbot",
-      "job_id": "b089dba19fe33a98de804b56",
-      "sources": [
-        "ashby"
-      ]
-    },
     "fp:98d70a75d18daff0": {
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
@@ -1121,8 +981,8 @@
       ]
     },
     "fp:999a5b85f8ef3109": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
       "company": "matchgroup",
       "role": "Finance Business Intelligence Analyst",
       "job_id": "8cb4fb1bcda82f38076fe8fc",
@@ -1130,34 +990,14 @@
         "lever"
       ]
     },
-    "fp:99f7aece8f5f615c": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "cursor",
-      "role": "Software Engineer, Enterprise Platform",
-      "job_id": "e50824894fec26154c9358cd",
-      "sources": [
-        "ashby"
-      ]
-    },
     "fp:9a461902c44c0d40": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
       "company": "scaleai",
       "role": "GenAI Compliance Operations & Programs Associate ",
       "job_id": "7526432fcf302ee701d79e47",
       "sources": [
         "greenhouse"
-      ]
-    },
-    "fp:9e94925b86bf4949": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "applyapply",
-      "role": "REMOTE (US) or Austin, TX",
-      "job_id": "998fac1380bb50c263c0a15e",
-      "sources": [
-        "hn_whos_hiring"
       ]
     },
     "fp:9f4a1914e178be18": {
@@ -1176,16 +1016,6 @@
       "company": "Juro",
       "role": "AI Engineer (Agentic team)",
       "job_id": "643d3c28c00716545c469c0e",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
-    "fp:a1483d1756fb9aba": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "Spade",
-      "role": "Multiple Engineering, AI/ML Data Science, Revenue, and Ops Roles",
-      "job_id": "833424f10a8348a73cdfb288",
       "sources": [
         "hn_whos_hiring"
       ]
@@ -1218,16 +1048,6 @@
       "job_id": "a21a812fa71468842d557777",
       "sources": [
         "linkedin"
-      ]
-    },
-    "fp:a4b395ac55337cc9": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "Shepherd",
-      "role": "Unknown role",
-      "job_id": "82cd0f9979cc0bdc8db233a0",
-      "sources": [
-        "hn_whos_hiring"
       ]
     },
     "fp:a564c8d93992546d": {
@@ -1290,36 +1110,6 @@
         "hn_whos_hiring"
       ]
     },
-    "fp:a92de8b15e18e73a": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "Kaavio",
-      "role": "REMOTE (US or Canada)",
-      "job_id": "ce8eca2320c76dfd28d1090a",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
-    "fp:a97e2dbc6400200e": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "cursor",
-      "role": "Software Engineer, User Operations",
-      "job_id": "a66a4c5c44f53a4df1347078",
-      "sources": [
-        "ashby"
-      ]
-    },
-    "fp:afa285f2d120a96b": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "Unknown",
-      "role": "Unknown role",
-      "job_id": "f6c028d1536577a3bad174a7",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
     "fp:b005c8c3a5814602": {
       "first_seen": "2026-11-03",
       "last_seen": "2026-11-03",
@@ -1361,8 +1151,8 @@
       ]
     },
     "fp:b54cb24910aa11e9": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
       "company": "perplexity",
       "role": "Business Development Representative",
       "job_id": "50d76c87bfdcbfc27eb16e37",
@@ -1391,8 +1181,8 @@
       ]
     },
     "fp:b67486168522d2bf": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
       "company": "perplexity",
       "role": "Internship - Search Machine Learning Engineer",
       "job_id": "8a41dd2b0e772429787e33f0",
@@ -1401,21 +1191,11 @@
       ]
     },
     "fp:b6d9d949fa70288d": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
       "company": "Stellar Science",
       "role": "Hybrid (USA) Albuquerque NM, Washington DC (Tysons VA), Dayton OH",
-      "job_id": "a69acc39b1efca8ce3b860e4",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
-    "fp:bb8c21e84021de02": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "ARTIFICIAL ANALYSIS",
-      "role": "MTS, Forward Deployed Engineer + more",
-      "job_id": "6f60b66004db22dd3faa25d3",
+      "job_id": "5f0c53ef97e5c672f37a3251",
       "sources": [
         "hn_whos_hiring"
       ]
@@ -1500,22 +1280,22 @@
         "hn_whos_hiring"
       ]
     },
-    "fp:c863a9696d1e1871": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "OpenSanctions",
-      "role": "Product Engineer",
-      "job_id": "5f9a7d5fa722c6d270c23eae",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
     "fp:ce6aaeb2127226ee": {
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "company": "We The Flywheel",
       "role": "Agentic QA Engineer",
       "job_id": "b84ea8bddd09f2dc60114257",
+      "sources": [
+        "hn_whos_hiring"
+      ]
+    },
+    "fp:d12e4ef0dacfa422": {
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "company": "NX1 Capital",
+      "role": "AI Engineer",
+      "job_id": "9f96a5c4975a5a61599b07ff",
       "sources": [
         "hn_whos_hiring"
       ]
@@ -1538,26 +1318,6 @@
       "job_id": "1d7a395d38030c5559ab84d1",
       "sources": [
         "greenhouse"
-      ]
-    },
-    "fp:d41aa6be0f3903a4": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "Cardog",
-      "role": "Toronto, Ontario",
-      "job_id": "a930673fbdd57781a0884b95",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
-    "fp:d6a0d8d81dd0a757": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "Baton",
-      "role": "San Francisco, CA (Hybrid)",
-      "job_id": "bfafb67b6351a05b7122e560",
-      "sources": [
-        "hn_whos_hiring"
       ]
     },
     "fp:d7d12b45bd712c72": {
@@ -1630,16 +1390,6 @@
         "linkedin"
       ]
     },
-    "fp:e58743ec6b374750": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "company": "cursor",
-      "role": "Research Scientist",
-      "job_id": "ae634d90ca29a6402f7136c8",
-      "sources": [
-        "ashby"
-      ]
-    },
     "fp:e6d5dc87fdb4dc9c": {
       "first_seen": "2026-11-14",
       "last_seen": "2026-11-14",
@@ -1690,6 +1440,26 @@
         "linkedin"
       ]
     },
+    "fp:ef04b240db9450d8": {
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "company": "Prior Labs",
+      "role": "Berlin / Freiburg / NYC",
+      "job_id": "80593d2f067bbc87c50a9d92",
+      "sources": [
+        "hn_whos_hiring"
+      ]
+    },
+    "fp:ef96c4a7be78dce7": {
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "company": "Springshare",
+      "role": "AI/ML Developer",
+      "job_id": "4381272de273b3c9b2afd82a",
+      "sources": [
+        "hn_whos_hiring"
+      ]
+    },
     "fp:f2e8c3ceda66f6c0": {
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-27",
@@ -1701,8 +1471,8 @@
       ]
     },
     "fp:f59d8c87adad99b4": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
       "company": "perplexity",
       "role": "Internship - Search Machine Learning Engineer",
       "job_id": "46bf7e63fd24333763d8e517",
@@ -1731,8 +1501,8 @@
       ]
     },
     "fp:f734395689840872": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
       "company": "notion",
       "role": "Sales Recruiter",
       "job_id": "a27b7d93803a59489c34a454",
@@ -1751,8 +1521,8 @@
       ]
     },
     "fp:fd4e52e967c36130": {
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
       "company": "matchgroup",
       "role": "Machine Learning Engineer (Match Group AI)",
       "job_id": "60ec78dc17eb982770b794ef",
