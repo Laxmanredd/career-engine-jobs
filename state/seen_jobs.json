@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-03T03:31:51",
+  "updated": "2026-12-04T03:32:44",
   "entries": {
     "017c040d9761ad9d21081b1b": {},
     "03142fe3103fafe884e5ef45": {},
@@ -100,16 +100,6 @@
         "hn_whos_hiring"
       ]
     },
-    "fp:0c08fbf8d98c1836": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
-      "company": "Sidel",
-      "role": "Advanced Data Analyst",
-      "job_id": "4ba4dffdcaaa586c1d208398",
-      "sources": [
-        "linkedin"
-      ]
-    },
     "fp:0c141d9e9371646f": {
       "first_seen": "2026-11-13",
       "last_seen": "2026-11-13",
@@ -128,16 +118,6 @@
       "job_id": "ea605db7d8f49326f43c637a",
       "sources": [
         "ashby"
-      ]
-    },
-    "fp:0c925b94b69c88fd": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
-      "company": "Middesk",
-      "role": "Unknown role",
-      "job_id": "9b9a63fcb274eddd9ad690ae",
-      "sources": [
-        "hn_whos_hiring"
       ]
     },
     "fp:15b91a06ed9498f5": {
@@ -170,26 +150,6 @@
         "hn_whos_hiring"
       ]
     },
-    "fp:18ea245d63a533a5": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
-      "company": "Fusionality",
-      "role": "Multiple Positions (Controls, SciML, Data Engineering)",
-      "job_id": "7ac62720c53bd04670367a11",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
-    "fp:19616e2dc1506294": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
-      "company": "University of Cambridge, University of Manchester",
-      "role": "PhD in AI / Earth Observation / Environmental Science",
-      "job_id": "8d114048d1b7c9bdd50a50c2",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
     "fp:1c1e75549515bbb9": {
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
@@ -206,16 +166,6 @@
       "company": "I'm Rajneesh Verma",
       "role": "AI Engineer currently working with a YC-backed startup",
       "job_id": "aad1a7313de6003569256a42",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
-    "fp:1c8175d628ed3f65": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
-      "company": "SerpApi",
-      "role": "Junior to Senior Fullstack Engineer multiple positions",
-      "job_id": "1c42fbc7665f5ca0f4b32b91",
       "sources": [
         "hn_whos_hiring"
       ]
@@ -258,16 +208,6 @@
       "job_id": "66d55a74de96c9908d165c84",
       "sources": [
         "linkedin"
-      ]
-    },
-    "fp:2835a04542dbb805": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
-      "company": "Vivral (Nair Engineering)",
-      "role": "ML, Systems (GPU), Hardware, and Embedded Engineers",
-      "job_id": "37cedfaebe742fd3c04d632a",
-      "sources": [
-        "hn_whos_hiring"
       ]
     },
     "fp:2bc928f34d3d7da4": {
@@ -360,16 +300,6 @@
         "hn_whos_hiring"
       ]
     },
-    "fp:387a18370179de2e": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
-      "company": "Fredrin",
-      "role": "GTM Engineer",
-      "job_id": "145ca15b083712ad9dddba51",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
     "fp:3c68f07edad4a73b": {
       "first_seen": "2026-11-26",
       "last_seen": "2026-11-26",
@@ -430,14 +360,14 @@
         "hn_whos_hiring"
       ]
     },
-    "fp:42f33a741594b624": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
-      "company": "SadServers",
-      "role": "Software Engineer",
-      "job_id": "cb12257add22822ac4eb1f6c",
+    "fp:4283647edaddaa9a": {
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "company": "Capgemini Engineering",
+      "role": "Test Automation Engineer",
+      "job_id": "61343d6b3ff8b9bb9b6a80ce",
       "sources": [
-        "hn_whos_hiring"
+        "linkedin"
       ]
     },
     "fp:450bfc2014311c36": {
@@ -451,8 +381,8 @@
       ]
     },
     "fp:49904dd15ba46fba": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
       "company": "matchgroup",
       "role": "Software Engineer, Android",
       "job_id": "7f8035c669d2953a6834598b",
@@ -500,26 +430,6 @@
         "hn_whos_hiring"
       ]
     },
-    "fp:5419b594b5f19729": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
-      "company": "United Risk",
-      "role": "Early-Career AI Engineers \u2013 Full-Stack, Data Science, Infrastructure/DevOps (10 openings)",
-      "job_id": "c2e5dca932825834da393163",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
-    "fp:5673c1100a2d0839": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
-      "company": "Spade",
-      "role": "Multiple Engineering, AI/ML Data Science, and Revenue roles",
-      "job_id": "8d5cb12bc652ebd3a6dac1bd",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
     "fp:57d5d83519b6368e": {
       "first_seen": "2026-11-21",
       "last_seen": "2026-11-21",
@@ -540,26 +450,6 @@
         "linkedin"
       ]
     },
-    "fp:59b72d17771c679b": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
-      "company": "Unknown",
-      "role": "Mechatronics Engineer, AI Engineer",
-      "job_id": "ff8e6dd7c4ff7fd6941d04df",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
-    "fp:5c43ff8f1ff99bd1": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
-      "company": "Vohuman - Agentastic",
-      "role": "San Francisco, Onsite",
-      "job_id": "c83d877dd0a71fbaf7c04006",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
     "fp:5e29855282f4dc71": {
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
@@ -570,14 +460,14 @@
         "hn_whos_hiring"
       ]
     },
-    "fp:5fcf47338dcf04f0": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
-      "company": "AI x Healthcare Startup",
-      "role": "Unknown role",
-      "job_id": "4c939eb9656a71b0bbf5577a",
+    "fp:6014411775756aa9": {
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "company": "KANINI",
+      "role": "KANINI - Data Scientist - Machine Learning",
+      "job_id": "42e27aeaab4b3b527e6675dd",
       "sources": [
-        "hn_whos_hiring"
+        "linkedin"
       ]
     },
     "fp:603780e5e157e130": {
@@ -588,16 +478,6 @@
       "job_id": "caccfbf89978d7431e13ac33",
       "sources": [
         "linkedin"
-      ]
-    },
-    "fp:6234763c532f9ae9": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
-      "company": "Lyra",
-      "role": "Unknown role",
-      "job_id": "7d36dead8db19e5706e3da99",
-      "sources": [
-        "hn_whos_hiring"
       ]
     },
     "fp:6499e32d53d29239": {
@@ -640,16 +520,6 @@
         "linkedin"
       ]
     },
-    "fp:6cf79819245ab7a4": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
-      "company": "Credit Genie",
-      "role": "Philadelphia / NYC / Toronto",
-      "job_id": "48f4a5891276f12a0040a99a",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
     "fp:74bc44b3e9ec466d": {
       "first_seen": "2026-11-21",
       "last_seen": "2026-11-21",
@@ -661,8 +531,8 @@
       ]
     },
     "fp:7525777a43805526": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
       "company": "Transaction Network Services (TNS)",
       "role": "Quality Assurance Engineer - Test Automation",
       "job_id": "3c82e23bfbc77dbedbcfdee6",
@@ -720,16 +590,6 @@
         "greenhouse"
       ]
     },
-    "fp:7bcce9c5ff32689b": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
-      "company": "Evaboot",
-      "role": "Agentic Python Engineer",
-      "job_id": "dbc09dd4e16695173fa250f4",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
     "fp:7c568b3094bcb3cb": {
       "first_seen": "2026-11-09",
       "last_seen": "2026-11-09",
@@ -761,8 +621,8 @@
       ]
     },
     "fp:7e9dbf11138e83de": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
       "company": "Buckman",
       "role": "Digital Software Engineer- QA Automation",
       "job_id": "d654178b607745b5b9c6bff7",
@@ -796,16 +656,6 @@
       "company": "Landlord",
       "role": "AI Engineer",
       "job_id": "3b84c036d4e08787c77bfea3",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
-    "fp:8460f2fd6ea13b82": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
-      "company": "Paradromics",
-      "role": "Embedded Software Engineer",
-      "job_id": "eb3be3ab36f4e898ad8cb371",
       "sources": [
         "hn_whos_hiring"
       ]
@@ -940,16 +790,6 @@
         "lever"
       ]
     },
-    "fp:94e09038fd4b04f0": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
-      "company": "Equall",
-      "role": "Backend Engineer, Foundations",
-      "job_id": "4f78ba68a5d667447496672d",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
     "fp:94ec805a89c4c26b": {
       "first_seen": "2026-11-07",
       "last_seen": "2026-11-07",
@@ -958,16 +798,6 @@
       "job_id": "37acf41993e2b3d2df82ca81",
       "sources": [
         "ashby"
-      ]
-    },
-    "fp:9517d9d23f7633c3": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
-      "company": "Simple Analytics",
-      "role": "DevOps Engineer",
-      "job_id": "938bc4f153fe77da868737a4",
-      "sources": [
-        "hn_whos_hiring"
       ]
     },
     "fp:98d70a75d18daff0": {
@@ -1001,8 +831,8 @@
       ]
     },
     "fp:9f4a1914e178be18": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
       "company": "OMS Business Digitalisation Pvt Ltd",
       "role": "QA Engineer \u2014 Automation Testing",
       "job_id": "4d460360b5fdb61efdff53f7",
@@ -1010,22 +840,12 @@
         "linkedin"
       ]
     },
-    "fp:9f990b2e709c97c5": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
-      "company": "Juro",
-      "role": "AI Engineer (Agentic team)",
-      "job_id": "643d3c28c00716545c469c0e",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
     "fp:a2854af52d972b17": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
       "company": "Unknown",
       "role": "Training & Consulting",
-      "job_id": "5fff77612f5477342057cacd",
+      "job_id": "146f0c470f2801caf30661b2",
       "sources": [
         "hn_whos_hiring"
       ]
@@ -1070,6 +890,16 @@
         "linkedin"
       ]
     },
+    "fp:a5b658cf63faa595": {
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "company": "Evenstamp",
+      "role": "[Systems / Security Engineer]",
+      "job_id": "2d7299506d3d2c135fc5306e",
+      "sources": [
+        "hn_whos_hiring"
+      ]
+    },
     "fp:a640befe2db248c1": {
       "first_seen": "2026-11-11",
       "last_seen": "2026-11-11",
@@ -1110,16 +940,6 @@
         "hn_whos_hiring"
       ]
     },
-    "fp:b005c8c3a5814602": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
-      "company": "Ledgebrook",
-      "role": "Engineering, Product & Data",
-      "job_id": "cb9dc5151c86f421396f09d1",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
     "fp:b1c96270cf9369b8": {
       "first_seen": "2026-11-19",
       "last_seen": "2026-11-19",
@@ -1136,16 +956,6 @@
       "company": "Coder",
       "role": "Unknown role",
       "job_id": "586542ab75cc89aa3409c7f8",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
-    "fp:b31c57e3e75b06e8": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
-      "company": "MixRank (YC S11)",
-      "role": "Software Engineers",
-      "job_id": "b76080eb51274c839a12c265",
       "sources": [
         "hn_whos_hiring"
       ]
@@ -1200,16 +1010,6 @@
         "hn_whos_hiring"
       ]
     },
-    "fp:be00f8c998119b7c": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
-      "company": "Helmsted",
-      "role": "Founding AI Engineer",
-      "job_id": "2fb9d46e7bd876b595f64287",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
     "fp:be0319eba6bba917": {
       "first_seen": "2026-11-09",
       "last_seen": "2026-11-09",
@@ -1231,11 +1031,11 @@
       ]
     },
     "fp:c0a3a42dccd7d5c3": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
       "company": "Distru",
       "role": "AI Product Engineer",
-      "job_id": "3039725730f2041c71f23bae",
+      "job_id": "459280ef28f0651eef58996a",
       "sources": [
         "hn_whos_hiring"
       ]
@@ -1410,6 +1210,16 @@
         "linkedin"
       ]
     },
+    "fp:e9575e241472d2d5": {
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "company": "Nova Credit",
+      "role": "Unknown role",
+      "job_id": "cee5bd4c6661c2fb4c55401d",
+      "sources": [
+        "hn_whos_hiring"
+      ]
+    },
     "fp:ea3f7e7a11e5b80f": {
       "first_seen": "2026-11-26",
       "last_seen": "2026-11-26",
@@ -1438,6 +1248,16 @@
       "job_id": "14b4a1abf5400576f2c5b271",
       "sources": [
         "linkedin"
+      ]
+    },
+    "fp:ec7c96818984eb2e": {
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "company": "Mokarran Industries",
+      "role": "Part-time Python developer (numerical and reinforcement-learning code)",
+      "job_id": "dfc37b293f56d7b9334a6bd1",
+      "sources": [
+        "hn_whos_hiring"
       ]
     },
     "fp:ef04b240db9450d8": {
@@ -1491,11 +1311,11 @@
       ]
     },
     "fp:f6a26ab52a9c287a": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
       "company": "Odoo",
       "role": "Software Developer (Python / JavaScript)",
-      "job_id": "071a8d35963027eb8d51a8c6",
+      "job_id": "ebf537032b21f28a3620b25c",
       "sources": [
         "hn_whos_hiring"
       ]
@@ -1528,16 +1348,6 @@
       "job_id": "60ec78dc17eb982770b794ef",
       "sources": [
         "lever"
-      ]
-    },
-    "fp:feb58330e4843a95": {
-      "first_seen": "2026-11-03",
-      "last_seen": "2026-11-03",
-      "company": "CNH",
-      "role": "AI Engineer Intern",
-      "job_id": "5afff3efdbea585484a93cd6",
-      "sources": [
-        "hn_whos_hiring"
       ]
     }
   }
