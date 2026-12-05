@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-04T03:32:44",
+  "updated": "2026-12-05T03:31:49",
   "entries": {
     "017c040d9761ad9d21081b1b": {},
     "03142fe3103fafe884e5ef45": {},
@@ -40,22 +40,12 @@
         "hn_whos_hiring"
       ]
     },
-    "fp:013b3e560080383f": {
-      "first_seen": "2026-11-04",
-      "last_seen": "2026-11-04",
-      "company": "ThreatMark",
-      "role": "Security, Machine Learning",
-      "job_id": "e169f43d676970c3517aae6c",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
     "fp:032e98a7e2f53877": {
-      "first_seen": "2026-11-04",
-      "last_seen": "2026-11-04",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
       "company": "Radar Labs",
       "role": "Software Engineers (SRE, ML, backend, full-stack, mobile, security, QA)",
-      "job_id": "f23eba9f732e63555d92eb85",
+      "job_id": "1952ddc6fd4b5d7657f13e73",
       "sources": [
         "hn_whos_hiring"
       ]
@@ -130,16 +120,6 @@
         "linkedin"
       ]
     },
-    "fp:16f6afa85316f30c": {
-      "first_seen": "2026-11-04",
-      "last_seen": "2026-11-04",
-      "company": "Antithesis",
-      "role": "Washington, DC, London",
-      "job_id": "2cc25bdbced4809b7d17892f",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
     "fp:170139cdb2ce89ab": {
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
@@ -200,6 +180,16 @@
         "hn_whos_hiring"
       ]
     },
+    "fp:235ff0e77cd1d028": {
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "company": "CORTEX",
+      "role": "REMOTE (UK)",
+      "job_id": "9340534eee1fb8b7b3623960",
+      "sources": [
+        "hn_whos_hiring"
+      ]
+    },
     "fp:25cc6b2237d90fe1": {
       "first_seen": "2026-11-21",
       "last_seen": "2026-11-21",
@@ -208,16 +198,6 @@
       "job_id": "66d55a74de96c9908d165c84",
       "sources": [
         "linkedin"
-      ]
-    },
-    "fp:2bc928f34d3d7da4": {
-      "first_seen": "2026-11-04",
-      "last_seen": "2026-11-04",
-      "company": "Baton",
-      "role": "San Francisco, CA (Hybrid)",
-      "job_id": "efc67826d7dbc82d660a081c",
-      "sources": [
-        "hn_whos_hiring"
       ]
     },
     "fp:2d021a214a8a00c6": {
@@ -238,16 +218,6 @@
       "job_id": "e28fa4ac269544d098a5e59e",
       "sources": [
         "hn_whos_hiring"
-      ]
-    },
-    "fp:2e0dd618daa81025": {
-      "first_seen": "2026-11-04",
-      "last_seen": "2026-11-04",
-      "company": "AI CERTs\u00ae - India",
-      "role": "Data Analyst &#8211; Startups",
-      "job_id": "fdef820c3337c95a416bb560",
-      "sources": [
-        "linkedin"
       ]
     },
     "fp:330641448f465cf0": {
@@ -390,16 +360,6 @@
         "lever"
       ]
     },
-    "fp:4b416676d9dedf57": {
-      "first_seen": "2026-11-04",
-      "last_seen": "2026-11-04",
-      "company": "scaleai",
-      "role": "Infrastructure Software Engineer, Enterprise GenAI",
-      "job_id": "69457e20a0f5d90ac78b2c43",
-      "sources": [
-        "greenhouse"
-      ]
-    },
     "fp:4e2d481d4fbebd9e": {
       "first_seen": "2026-11-13",
       "last_seen": "2026-11-13",
@@ -420,14 +380,14 @@
         "ashby"
       ]
     },
-    "fp:539037297fa3989d": {
-      "first_seen": "2026-11-04",
-      "last_seen": "2026-11-04",
-      "company": "Opsfleet",
-      "role": "AI Engineer (Agentic / GenAI)",
-      "job_id": "b30802f0e6b4a22d1f0aff45",
+    "fp:54629c81cdb17619": {
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "company": "Jumpstart",
+      "role": "Data Analyst at VC backed HealthTech startup",
+      "job_id": "9a157e98d0c9d4268f6c8193",
       "sources": [
-        "hn_whos_hiring"
+        "linkedin"
       ]
     },
     "fp:57d5d83519b6368e": {
@@ -730,16 +690,6 @@
         "ashby"
       ]
     },
-    "fp:8e112e11cb3edc24": {
-      "first_seen": "2026-11-04",
-      "last_seen": "2026-11-04",
-      "company": "Scento",
-      "role": "Paris, Berlin",
-      "job_id": "6ef56f52a77e25d5908a5b1d",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
     "fp:8e796e6fa95fddfe": {
       "first_seen": "2026-11-07",
       "last_seen": "2026-11-07",
@@ -756,16 +706,6 @@
       "company": "JPMorganChase",
       "role": "Software Engineer III ( Java, AWS, SQL)",
       "job_id": "1e2196755b7ef60f35e3db7c",
-      "sources": [
-        "linkedin"
-      ]
-    },
-    "fp:9121b62a368cf786": {
-      "first_seen": "2026-11-04",
-      "last_seen": "2026-11-04",
-      "company": "Wipro",
-      "role": "DATA ANALYST L3",
-      "job_id": "3b523b279ecbec9c879ca100",
       "sources": [
         "linkedin"
       ]
@@ -950,16 +890,6 @@
         "linkedin"
       ]
     },
-    "fp:b2895bfa2a7f0333": {
-      "first_seen": "2026-11-04",
-      "last_seen": "2026-11-04",
-      "company": "Coder",
-      "role": "Unknown role",
-      "job_id": "586542ab75cc89aa3409c7f8",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
     "fp:b54cb24910aa11e9": {
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
@@ -1050,6 +980,16 @@
         "ashby"
       ]
     },
+    "fp:c2ce2318614b4ed6": {
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "company": "Evlo AI",
+      "role": "Business Data Analyst",
+      "job_id": "91361f8034e7bf981518a495",
+      "sources": [
+        "linkedin"
+      ]
+    },
     "fp:c2db0b44d85b06e5": {
       "first_seen": "2026-11-05",
       "last_seen": "2026-11-05",
@@ -1061,11 +1001,11 @@
       ]
     },
     "fp:c33de9f07f25171d": {
-      "first_seen": "2026-11-04",
-      "last_seen": "2026-11-04",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
       "company": "Odoo",
       "role": "Software Developer",
-      "job_id": "105d7a74ef3ecb2c44c986cc",
+      "job_id": "c527aa24a3fcee4ddca4f914",
       "sources": [
         "hn_whos_hiring"
       ]
