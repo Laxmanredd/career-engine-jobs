@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-06T03:31:58",
+  "updated": "2026-12-07T03:31:42",
   "entries": {
     "017c040d9761ad9d21081b1b": {},
     "03142fe3103fafe884e5ef45": {},
@@ -140,16 +140,6 @@
         "hn_whos_hiring"
       ]
     },
-    "fp:1c4af99cac913855": {
-      "first_seen": "2026-11-06",
-      "last_seen": "2026-11-06",
-      "company": "I'm Rajneesh Verma",
-      "role": "AI Engineer currently working with a YC-backed startup",
-      "job_id": "aad1a7313de6003569256a42",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
     "fp:1da1623c3f99d096": {
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
@@ -248,16 +238,6 @@
       "job_id": "0399920002b5db346c2ab2da",
       "sources": [
         "linkedin"
-      ]
-    },
-    "fp:36f977fcb25c44e5": {
-      "first_seen": "2026-11-06",
-      "last_seen": "2026-11-06",
-      "company": "Sortrace",
-      "role": "Computer Vision Engineer, Junior Frontend Engineer",
-      "job_id": "04f934c86b56700568847222",
-      "sources": [
-        "hn_whos_hiring"
       ]
     },
     "fp:3c68f07edad4a73b": {
@@ -500,16 +480,6 @@
         "greenhouse"
       ]
     },
-    "fp:77764c94fa4f7184": {
-      "first_seen": "2026-11-06",
-      "last_seen": "2026-11-06",
-      "company": "scaleai",
-      "role": "Machine Learning Research Scientist, Post-Training",
-      "job_id": "cc4d22b4b3426d5e7109fe42",
-      "sources": [
-        "greenhouse"
-      ]
-    },
     "fp:785fc014ffaba3ca": {
       "first_seen": "2026-11-11",
       "last_seen": "2026-11-11",
@@ -528,16 +498,6 @@
       "job_id": "1703e8e158a010822ba62097",
       "sources": [
         "lever"
-      ]
-    },
-    "fp:7ae2a22631cc6c53": {
-      "first_seen": "2026-11-06",
-      "last_seen": "2026-11-06",
-      "company": "scaleai",
-      "role": "Machine Learning Research Scientist, Evaluations",
-      "job_id": "bd4638f51b7f85989a66e614",
-      "sources": [
-        "greenhouse"
       ]
     },
     "fp:7c568b3094bcb3cb": {
@@ -628,16 +588,6 @@
       "job_id": "ad0bc46edebcde443b2ff0aa",
       "sources": [
         "lever"
-      ]
-    },
-    "fp:85f08f68ed55de58": {
-      "first_seen": "2026-11-06",
-      "last_seen": "2026-11-06",
-      "company": "scaleai",
-      "role": "Machine Learning Fellow - Human Frontier Collective",
-      "job_id": "1d7a395d38030c5559ab84d1",
-      "sources": [
-        "greenhouse"
       ]
     },
     "fp:89ac9bc1100aedcc": {
@@ -778,16 +728,6 @@
       "job_id": "146f0c470f2801caf30661b2",
       "sources": [
         "hn_whos_hiring"
-      ]
-    },
-    "fp:a3bddf4fbea40ab8": {
-      "first_seen": "2026-11-06",
-      "last_seen": "2026-11-06",
-      "company": "The Sleep Company",
-      "role": "Data Analyst",
-      "job_id": "37c2d7cd216e14347b58b4eb",
-      "sources": [
-        "linkedin"
       ]
     },
     "fp:a3f32886147efd65": {
@@ -1058,16 +998,6 @@
       "job_id": "d46285080e312b9d19e5a3ab",
       "sources": [
         "lever"
-      ]
-    },
-    "fp:dbd9a182d10e6748": {
-      "first_seen": "2026-11-06",
-      "last_seen": "2026-11-06",
-      "company": "scaleai",
-      "role": "Machine Learning Engineer, Public Sector",
-      "job_id": "2692808f629cb21c187986bb",
-      "sources": [
-        "greenhouse"
       ]
     },
     "fp:dcb0c62a0816addb": {
