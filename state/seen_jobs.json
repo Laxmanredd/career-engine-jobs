@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-07T03:31:42",
+  "updated": "2026-12-08T03:31:52",
   "entries": {
     "017c040d9761ad9d21081b1b": {},
     "03142fe3103fafe884e5ef45": {},
@@ -61,8 +61,8 @@
       ]
     },
     "fp:0613abd3f72c6c07": {
-      "first_seen": "2026-11-07",
-      "last_seen": "2026-11-07",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
       "company": "notion",
       "role": "Software Engineering Intern, Frontend (Summer 2027)",
       "job_id": "0d6e6bf5ecf577d849de88d6",
@@ -220,16 +220,6 @@
         "linkedin"
       ]
     },
-    "fp:34aed708a96b3164": {
-      "first_seen": "2026-11-07",
-      "last_seen": "2026-11-07",
-      "company": "Prior Labs",
-      "role": "Berlin, Freiburg, NYC",
-      "job_id": "d2854ff4c46ee194af89169b",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
     "fp:34ea06514545883c": {
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
@@ -328,6 +318,16 @@
       "job_id": "7f8035c669d2953a6834598b",
       "sources": [
         "lever"
+      ]
+    },
+    "fp:4b416676d9dedf57": {
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "company": "scaleai",
+      "role": "Infrastructure Software Engineer, Enterprise GenAI",
+      "job_id": "69457e20a0f5d90ac78b2c43",
+      "sources": [
+        "greenhouse"
       ]
     },
     "fp:4e2d481d4fbebd9e": {
@@ -491,8 +491,8 @@
       ]
     },
     "fp:7a82f2fda4e87ead": {
-      "first_seen": "2026-11-07",
-      "last_seen": "2026-11-07",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
       "company": "matchgroup",
       "role": "Machine Learning Engineer Intern",
       "job_id": "1703e8e158a010822ba62097",
@@ -528,6 +528,16 @@
       "job_id": "47c4268ded7c2972e2219d03",
       "sources": [
         "lever"
+      ]
+    },
+    "fp:7db921a17480ac31": {
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "company": "Coder",
+      "role": "Unknown role",
+      "job_id": "b474bb39a3658ce6be69f811",
+      "sources": [
+        "hn_whos_hiring"
       ]
     },
     "fp:7e9dbf11138e83de": {
@@ -631,8 +641,8 @@
       ]
     },
     "fp:8e796e6fa95fddfe": {
-      "first_seen": "2026-11-07",
-      "last_seen": "2026-11-07",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
       "company": "matchgroup",
       "role": "Data Scientist Intern",
       "job_id": "962b742817a390f4ccb15864",
@@ -671,8 +681,8 @@
       ]
     },
     "fp:94ec805a89c4c26b": {
-      "first_seen": "2026-11-07",
-      "last_seen": "2026-11-07",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
       "company": "notion",
       "role": "Software Engineering Intern, iOS (Summer 2027)",
       "job_id": "37acf41993e2b3d2df82ca81",
@@ -781,8 +791,8 @@
       ]
     },
     "fp:a700d291f2124ec6": {
-      "first_seen": "2026-11-07",
-      "last_seen": "2026-11-07",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
       "company": "matchgroup",
       "role": "Data Science Internship",
       "job_id": "1d1ea4ad3460f963d8f30179",
@@ -930,6 +940,16 @@
         "hn_whos_hiring"
       ]
     },
+    "fp:cd8a4e274ac40639": {
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "company": "ZYAKU LLC",
+      "role": "Yerevan, Armenia",
+      "job_id": "48d5e60dfb0865b8923554a3",
+      "sources": [
+        "hn_whos_hiring"
+      ]
+    },
     "fp:ce6aaeb2127226ee": {
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
@@ -991,8 +1011,8 @@
       ]
     },
     "fp:d8cad3a2edd268f2": {
-      "first_seen": "2026-11-07",
-      "last_seen": "2026-11-07",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
       "company": "matchgroup",
       "role": "Backend Engineer Intern",
       "job_id": "d46285080e312b9d19e5a3ab",
@@ -1158,6 +1178,16 @@
       "job_id": "a27b7d93803a59489c34a454",
       "sources": [
         "ashby"
+      ]
+    },
+    "fp:f9365be8041d1573": {
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "company": "matchgroup",
+      "role": "Machine Learning Engineer II",
+      "job_id": "3737f1e7d6db64a6edbc6681",
+      "sources": [
+        "lever"
       ]
     },
     "fp:fc1e4c87dfa36806": {
