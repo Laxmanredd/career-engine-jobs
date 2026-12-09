@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-08T03:31:52",
+  "updated": "2026-12-09T03:31:47",
   "entries": {
     "017c040d9761ad9d21081b1b": {},
     "03142fe3103fafe884e5ef45": {},
@@ -106,6 +106,16 @@
       "company": "notion",
       "role": "Market Researcher",
       "job_id": "ea605db7d8f49326f43c637a",
+      "sources": [
+        "ashby"
+      ]
+    },
+    "fp:108cc5713d58f479": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "company": "linear",
+      "role": "Developer Relations",
+      "job_id": "d2000bb4882b5476fa9e3387",
       "sources": [
         "ashby"
       ]
@@ -320,6 +330,16 @@
         "lever"
       ]
     },
+    "fp:4a164998490c04e3": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "company": "linear",
+      "role": "Product Support Specialist, APAC",
+      "job_id": "bb0881a9b623e7afbb7e8594",
+      "sources": [
+        "ashby"
+      ]
+    },
     "fp:4b416676d9dedf57": {
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
@@ -350,6 +370,16 @@
         "ashby"
       ]
     },
+    "fp:53eb03ac6fe3b117": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "company": "linear",
+      "role": "Product Support Specialist, Eastern/Central Time",
+      "job_id": "88e983f535515ca0ae7f7071",
+      "sources": [
+        "ashby"
+      ]
+    },
     "fp:54629c81cdb17619": {
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
@@ -358,6 +388,16 @@
       "job_id": "9a157e98d0c9d4268f6c8193",
       "sources": [
         "linkedin"
+      ]
+    },
+    "fp:55f9546eb7ff9f7e": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "company": "linear",
+      "role": "Product Support Specialist, Pacific/Mountain Time",
+      "job_id": "928c0f7dddac5df38dd56a7d",
+      "sources": [
+        "ashby"
       ]
     },
     "fp:57d5d83519b6368e": {
@@ -416,6 +456,16 @@
       "company": "notion",
       "role": "Software Engineer, Early Career (AI)",
       "job_id": "d866f2dde4de239f16b4b7ef",
+      "sources": [
+        "ashby"
+      ]
+    },
+    "fp:6781664866bff372": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "company": "linear",
+      "role": "Product Support Specialist, APAC",
+      "job_id": "79f61be41a1f5400bfb5f59f",
       "sources": [
         "ashby"
       ]
@@ -578,6 +628,16 @@
       "job_id": "3b84c036d4e08787c77bfea3",
       "sources": [
         "hn_whos_hiring"
+      ]
+    },
+    "fp:834ae9f75513cfeb": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "company": "matchgroup",
+      "role": "Programmatic Yield Analyst",
+      "job_id": "7af329ff1c6bf292e6ccd1fe",
+      "sources": [
+        "lever"
       ]
     },
     "fp:846d754fa3ead63b": {
@@ -1048,6 +1108,26 @@
       "job_id": "bdc4e853542a7d105e0a5524",
       "sources": [
         "linkedin"
+      ]
+    },
+    "fp:de4ef12c17ea4682": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "company": "linear",
+      "role": "Developer Relations",
+      "job_id": "9c0018f3f701482c7bd4a4c1",
+      "sources": [
+        "ashby"
+      ]
+    },
+    "fp:e33dd5d9fec67aa6": {
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "company": "DataSF (City & County of San Francisco)",
+      "role": "Data Engineer",
+      "job_id": "260598d6aca0502f65cf635b",
+      "sources": [
+        "hn_whos_hiring"
       ]
     },
     "fp:e6d5dc87fdb4dc9c": {
