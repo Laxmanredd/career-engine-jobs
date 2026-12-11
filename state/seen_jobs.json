@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-09T03:31:47",
+  "updated": "2026-12-11T03:31:56",
   "entries": {
     "017c040d9761ad9d21081b1b": {},
     "03142fe3103fafe884e5ef45": {},
@@ -180,6 +180,16 @@
         "hn_whos_hiring"
       ]
     },
+    "fp:22a628364d455206": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "company": "Footprint",
+      "role": "Unknown role",
+      "job_id": "36d78af60de3ae37ed105dec",
+      "sources": [
+        "hn_whos_hiring"
+      ]
+    },
     "fp:235ff0e77cd1d028": {
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
@@ -201,8 +211,8 @@
       ]
     },
     "fp:2d021a214a8a00c6": {
-      "first_seen": "2026-11-09",
-      "last_seen": "2026-11-09",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
       "company": "Neudesic Technologies Private Limited",
       "role": "QA Automation Consultant",
       "job_id": "e5115f99e82d251eb6e44a76",
@@ -218,6 +228,16 @@
       "job_id": "e28fa4ac269544d098a5e59e",
       "sources": [
         "hn_whos_hiring"
+      ]
+    },
+    "fp:2e0dd618daa81025": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "company": "AI CERTs\u00ae - India",
+      "role": "Data Analyst &#8211; Startups",
+      "job_id": "fdef820c3337c95a416bb560",
+      "sources": [
+        "linkedin"
       ]
     },
     "fp:330641448f465cf0": {
@@ -310,6 +330,16 @@
         "linkedin"
       ]
     },
+    "fp:42ce1ba528056b0e": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "company": "notion",
+      "role": "Research Engineer, Notion Labs",
+      "job_id": "179f09f599007cf31a17122e",
+      "sources": [
+        "ashby"
+      ]
+    },
     "fp:450bfc2014311c36": {
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-20",
@@ -348,6 +378,16 @@
       "job_id": "69457e20a0f5d90ac78b2c43",
       "sources": [
         "greenhouse"
+      ]
+    },
+    "fp:4b6b66510ca4cc54": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "company": "notion",
+      "role": "Data Scientist, Growth Marketing ",
+      "job_id": "c6355e63d477a27c891da446",
+      "sources": [
+        "ashby"
       ]
     },
     "fp:4e2d481d4fbebd9e": {
@@ -481,8 +521,8 @@
       ]
     },
     "fp:69210d2c5337a0d5": {
-      "first_seen": "2026-11-10",
-      "last_seen": "2026-11-10",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
       "company": "notion",
       "role": "Software Engineer, Web Infrastructure",
       "job_id": "654c6eb821baff0d3f512150",
@@ -498,6 +538,16 @@
       "job_id": "356895d2f3ac5dfd30f696bc",
       "sources": [
         "linkedin"
+      ]
+    },
+    "fp:74315f6752181b53": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "company": "SEEKING WORK",
+      "role": "Remote (CET / UTC+1)",
+      "job_id": "4cf4eb3ba343aa4bbfe9ce64",
+      "sources": [
+        "hn_whos_hiring"
       ]
     },
     "fp:74bc44b3e9ec466d": {
@@ -550,12 +600,12 @@
         "lever"
       ]
     },
-    "fp:7c568b3094bcb3cb": {
-      "first_seen": "2026-11-09",
-      "last_seen": "2026-11-09",
-      "company": "Evlo AI",
-      "role": "Data Analyst",
-      "job_id": "95a4d946426a1371a8c045d0",
+    "fp:7bd75f11640b6df3": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "company": "Bolder Apps - AI Native AgentCy",
+      "role": "ML Engineer (AI / LLM)",
+      "job_id": "23de0aebf2ded73c9b319651",
       "sources": [
         "linkedin"
       ]
@@ -780,6 +830,16 @@
         "greenhouse"
       ]
     },
+    "fp:9e96eaf2f70422e4": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "company": "Alex AI",
+      "role": "Data Analyst Junior",
+      "job_id": "083d0d68b4d682f6a0c3b9b4",
+      "sources": [
+        "linkedin"
+      ]
+    },
     "fp:9f4a1914e178be18": {
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-04",
@@ -850,6 +910,16 @@
         "linkedin"
       ]
     },
+    "fp:a67093ae0426ebcc": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "company": "Multifactor (YC F25)",
+      "role": "San Francisco",
+      "job_id": "148fe8674013bf54ce63506b",
+      "sources": [
+        "hn_whos_hiring"
+      ]
+    },
     "fp:a700d291f2124ec6": {
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
@@ -880,12 +950,32 @@
         "hn_whos_hiring"
       ]
     },
+    "fp:afa285f2d120a96b": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "company": "Unknown",
+      "role": "Unknown role",
+      "job_id": "a32f77d064e404ce964538b6",
+      "sources": [
+        "hn_whos_hiring"
+      ]
+    },
     "fp:b1c96270cf9369b8": {
       "first_seen": "2026-11-19",
       "last_seen": "2026-11-19",
       "company": "Capgemini Engineering",
       "role": "Test Automation Engineer",
       "job_id": "985fb23d8a7321a64a434f82",
+      "sources": [
+        "linkedin"
+      ]
+    },
+    "fp:b2f78fac6ad6aee4": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "company": "CGI",
+      "role": "QA Automation Tester - 1SHLJP00014025",
+      "job_id": "fa13bfa59532e550dbf08411",
       "sources": [
         "linkedin"
       ]
@@ -938,16 +1028,6 @@
       "job_id": "5f0c53ef97e5c672f37a3251",
       "sources": [
         "hn_whos_hiring"
-      ]
-    },
-    "fp:be0319eba6bba917": {
-      "first_seen": "2026-11-09",
-      "last_seen": "2026-11-09",
-      "company": "Evlo AI",
-      "role": "Business Data Analyst",
-      "job_id": "67d30f9a05edd0b31c79b952",
-      "sources": [
-        "linkedin"
       ]
     },
     "fp:bf18bd64e3c616df": {
@@ -1050,6 +1130,16 @@
         "greenhouse"
       ]
     },
+    "fp:d5fdd5c6304deb64": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "company": "HONHR",
+      "role": "Machine Learning Engineer in Chennai, Delhi, Kolkata, Mumbai, Bangalore",
+      "job_id": "aa1cd944390903d9392b9c71",
+      "sources": [
+        "linkedin"
+      ]
+    },
     "fp:d7d12b45bd712c72": {
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
@@ -1146,6 +1236,16 @@
       "company": "Wipro",
       "role": "DATA ANALYST L4",
       "job_id": "a68273024848eecebf0f9e22",
+      "sources": [
+        "linkedin"
+      ]
+    },
+    "fp:e9273ed6edaf353a": {
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "company": "HONHR",
+      "role": "Machine Learning Engineer in Chennai, Delhi, Kolkata, Mumbai, Bangalore",
+      "job_id": "6a45975a8270d27f1dd0efce",
       "sources": [
         "linkedin"
       ]
