@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-11T03:31:56",
+  "updated": "2026-12-12T03:31:49",
   "entries": {
     "017c040d9761ad9d21081b1b": {},
     "03142fe3103fafe884e5ef45": {},
@@ -300,16 +300,6 @@
         "linkedin"
       ]
     },
-    "fp:40a5ef906b340fb4": {
-      "first_seen": "2026-11-11",
-      "last_seen": "2026-11-11",
-      "company": "cursor",
-      "role": "Model Engineer",
-      "job_id": "0fe9e5ca3dc0cf3ed36fc720",
-      "sources": [
-        "ashby"
-      ]
-    },
     "fp:42341e3472f4dc26": {
       "first_seen": "2026-11-17",
       "last_seen": "2026-11-17",
@@ -540,6 +530,16 @@
         "linkedin"
       ]
     },
+    "fp:6c7515f22abd1fc6": {
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "company": "Stradem",
+      "role": "Full-Stack Engineer (TypeScript, React, Cloudflare Workers)",
+      "job_id": "006a2ce6514e74a759a2c8ac",
+      "sources": [
+        "hn_whos_hiring"
+      ]
+    },
     "fp:74315f6752181b53": {
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
@@ -578,16 +578,6 @@
       "job_id": "b5b51ba7a0e6ace6f059d8cf",
       "sources": [
         "greenhouse"
-      ]
-    },
-    "fp:785fc014ffaba3ca": {
-      "first_seen": "2026-11-11",
-      "last_seen": "2026-11-11",
-      "company": "Evlo AI",
-      "role": "Data Analyst",
-      "job_id": "f66312b54008b8882804967e",
-      "sources": [
-        "linkedin"
       ]
     },
     "fp:7a82f2fda4e87ead": {
@@ -718,6 +708,16 @@
       "job_id": "6b660d5b4f43db2daec72bb3",
       "sources": [
         "hn_whos_hiring"
+      ]
+    },
+    "fp:8b24e42c029d81b6": {
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "company": "SuperPe Marketplace Private Limited",
+      "role": "Quality Assurance Engineer",
+      "job_id": "1065b4622dff3b271f4a151c",
+      "sources": [
+        "linkedin"
       ]
     },
     "fp:8bb54eab54780267": {
@@ -900,16 +900,6 @@
         "hn_whos_hiring"
       ]
     },
-    "fp:a640befe2db248c1": {
-      "first_seen": "2026-11-11",
-      "last_seen": "2026-11-11",
-      "company": "Harper",
-      "role": "AI / ML Engineer (LLM & Agents), Seoul (Top-of-Market Pay + Equity) at High-Growth AI Startups",
-      "job_id": "eef5429ceb637d052b2eb4a4",
-      "sources": [
-        "linkedin"
-      ]
-    },
     "fp:a67093ae0426ebcc": {
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
@@ -1070,6 +1060,16 @@
         "hn_whos_hiring"
       ]
     },
+    "fp:c3fcdf9e6d93e9d8": {
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "company": "TomTom",
+      "role": "Data Scientist - II ( 3- 5 Yrs, Databricks, Pyspark, Statistical Analysis, ML, DL)",
+      "job_id": "f24cd1c70bed69efc257c771",
+      "sources": [
+        "linkedin"
+      ]
+    },
     "fp:c5a139614700d8b4": {
       "first_seen": "2026-11-12",
       "last_seen": "2026-11-12",
@@ -1078,6 +1078,16 @@
       "job_id": "902c585109fc2b27e9addcb5",
       "sources": [
         "hn_whos_hiring"
+      ]
+    },
+    "fp:c8053b34dfb0c1c9": {
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "company": "Trellance Cooperative Holdings, Inc.",
+      "role": "Data Analyst",
+      "job_id": "610d7f3be06742533bae99d0",
+      "sources": [
+        "linkedin"
       ]
     },
     "fp:cd8a4e274ac40639": {
