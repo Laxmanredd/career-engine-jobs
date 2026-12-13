@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-12T03:31:49",
+  "updated": "2026-12-13T03:31:43",
   "entries": {
     "017c040d9761ad9d21081b1b": {},
     "03142fe3103fafe884e5ef45": {},
@@ -290,16 +290,6 @@
         "lever"
       ]
     },
-    "fp:3e11761a109c6876": {
-      "first_seen": "2026-11-12",
-      "last_seen": "2026-11-12",
-      "company": "Wipro",
-      "role": "DATA ANALYST L4",
-      "job_id": "fbd89b2f982feadedb76a7e0",
-      "sources": [
-        "linkedin"
-      ]
-    },
     "fp:42341e3472f4dc26": {
       "first_seen": "2026-11-17",
       "last_seen": "2026-11-17",
@@ -391,8 +381,8 @@
       ]
     },
     "fp:52906c129c6935b8": {
-      "first_seen": "2026-11-12",
-      "last_seen": "2026-11-12",
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
       "company": "notion",
       "role": "GTM Recruiter, Singapore",
       "job_id": "f040a95497a3bf7dd87a326d",
@@ -600,16 +590,6 @@
         "linkedin"
       ]
     },
-    "fp:7c7a8dbcea67b4b5": {
-      "first_seen": "2026-11-12",
-      "last_seen": "2026-11-12",
-      "company": "Hemant Singh",
-      "role": "Software Engineer / Backend Engineer",
-      "job_id": "41c54b17d2aa080afeb865ae",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
     "fp:7ceb199c04a3f584": {
       "first_seen": "2026-11-28",
       "last_seen": "2026-11-28",
@@ -638,36 +618,6 @@
       "job_id": "d654178b607745b5b9c6bff7",
       "sources": [
         "linkedin"
-      ]
-    },
-    "fp:7fa1b6704d38ddb0": {
-      "first_seen": "2026-11-12",
-      "last_seen": "2026-11-12",
-      "company": "Erica Holloway",
-      "role": "Talent Sourcer",
-      "job_id": "4d79b74a639d4c77e2e1d7ef",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
-    "fp:80b2d16d6e2f0e94": {
-      "first_seen": "2026-11-12",
-      "last_seen": "2026-11-12",
-      "company": "EXL",
-      "role": "Data Analyst",
-      "job_id": "15c9a81816dede7c44c8685c",
-      "sources": [
-        "linkedin"
-      ]
-    },
-    "fp:81b7312acf6ebadf": {
-      "first_seen": "2026-11-12",
-      "last_seen": "2026-11-12",
-      "company": "Landlord",
-      "role": "AI Engineer",
-      "job_id": "3b84c036d4e08787c77bfea3",
-      "sources": [
-        "hn_whos_hiring"
       ]
     },
     "fp:834ae9f75513cfeb": {
@@ -870,16 +820,6 @@
         "linkedin"
       ]
     },
-    "fp:a564c8d93992546d": {
-      "first_seen": "2026-11-12",
-      "last_seen": "2026-11-12",
-      "company": "RapidClaims",
-      "role": "Machine Learning Engineer",
-      "job_id": "f777331ae784f94a5c0be1a8",
-      "sources": [
-        "linkedin"
-      ]
-    },
     "fp:a59a4a3c20a6bc3e": {
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
@@ -1068,16 +1008,6 @@
       "job_id": "f24cd1c70bed69efc257c771",
       "sources": [
         "linkedin"
-      ]
-    },
-    "fp:c5a139614700d8b4": {
-      "first_seen": "2026-11-12",
-      "last_seen": "2026-11-12",
-      "company": "Steven Hobbs",
-      "role": "Quality, Operations & Bioinformatics / Software Support",
-      "job_id": "902c585109fc2b27e9addcb5",
-      "sources": [
-        "hn_whos_hiring"
       ]
     },
     "fp:c8053b34dfb0c1c9": {
