@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-13T03:31:43",
+  "updated": "2026-12-14T03:32:25",
   "entries": {
     "017c040d9761ad9d21081b1b": {},
     "03142fe3103fafe884e5ef45": {},
@@ -90,16 +90,6 @@
         "hn_whos_hiring"
       ]
     },
-    "fp:0c141d9e9371646f": {
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13",
-      "company": "videosdk.live",
-      "role": "Machine Learning Engineer",
-      "job_id": "ce65021f516d035cb8209cba",
-      "sources": [
-        "linkedin"
-      ]
-    },
     "fp:0c55bcb46bc4c3b6": {
       "first_seen": "2026-11-18",
       "last_seen": "2026-11-18",
@@ -118,16 +108,6 @@
       "job_id": "d2000bb4882b5476fa9e3387",
       "sources": [
         "ashby"
-      ]
-    },
-    "fp:15b91a06ed9498f5": {
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13",
-      "company": "ind\u0113 wild",
-      "role": "Junior Data Analyst",
-      "job_id": "2680491e68794cadb466ed83",
-      "sources": [
-        "linkedin"
       ]
     },
     "fp:170139cdb2ce89ab": {
@@ -300,6 +280,16 @@
         "hn_whos_hiring"
       ]
     },
+    "fp:4283030c432ff51c": {
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "company": "APPLICATIONS CLOSED Stradem",
+      "role": "Full-Stack Engineer (TypeScript, React, Cloudflare Workers)",
+      "job_id": "233c1ca8ed1f0fa917814feb",
+      "sources": [
+        "hn_whos_hiring"
+      ]
+    },
     "fp:4283647edaddaa9a": {
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-04",
@@ -368,16 +358,6 @@
       "job_id": "c6355e63d477a27c891da446",
       "sources": [
         "ashby"
-      ]
-    },
-    "fp:4e2d481d4fbebd9e": {
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13",
-      "company": "Genentech",
-      "role": "2027 Interns",
-      "job_id": "4e5d140747dd3bcd73d1d4ad",
-      "sources": [
-        "hn_whos_hiring"
       ]
     },
     "fp:52906c129c6935b8": {
@@ -460,16 +440,6 @@
         "linkedin"
       ]
     },
-    "fp:603780e5e157e130": {
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13",
-      "company": "ImagineArt",
-      "role": "Associate Machine Learning Engineer",
-      "job_id": "caccfbf89978d7431e13ac33",
-      "sources": [
-        "linkedin"
-      ]
-    },
     "fp:6499e32d53d29239": {
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
@@ -491,8 +461,8 @@
       ]
     },
     "fp:67f140bbfc26850e": {
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "company": "Wynisco Inc.",
       "role": "Data Analyst",
       "job_id": "1fcc092cf7766992ff9c4605",
@@ -1051,8 +1021,8 @@
       ]
     },
     "fp:d2a325b5cd35e395": {
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "company": "FactoFlare AI",
       "role": "Machine Learning Engineer",
       "job_id": "d34f53201f947a2615cabb8f",
@@ -1211,8 +1181,8 @@
       ]
     },
     "fp:eb51de5b530ed43e": {
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-11-13",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "company": "LodgIQ",
       "role": "Machine Learning Engineer",
       "job_id": "f78e35218ae4c87d7b2633d5",
