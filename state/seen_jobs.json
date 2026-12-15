@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-14T03:32:25",
+  "updated": "2026-12-15T03:31:39",
   "entries": {
     "017c040d9761ad9d21081b1b": {},
     "03142fe3103fafe884e5ef45": {},
@@ -140,16 +140,6 @@
         "linkedin"
       ]
     },
-    "fp:1f432f5f44266ac9": {
-      "first_seen": "2026-11-14",
-      "last_seen": "2026-11-14",
-      "company": "cursor",
-      "role": "Model Engineer, RL Data",
-      "job_id": "be279cfa99876126fbd0aa3e",
-      "sources": [
-        "ashby"
-      ]
-    },
     "fp:20870df9b067c0bd": {
       "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
@@ -268,6 +258,16 @@
       "job_id": "d2fa955721d1ab3c55d9e237",
       "sources": [
         "lever"
+      ]
+    },
+    "fp:41d2d161a48c18ea": {
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "company": "half radiation llc",
+      "role": "offensive security / red team engineer (full-time or fractional)",
+      "job_id": "10dbef15a9806ba3246d1585",
+      "sources": [
+        "hn_whos_hiring"
       ]
     },
     "fp:42341e3472f4dc26": {
@@ -780,16 +780,6 @@
         "hn_whos_hiring"
       ]
     },
-    "fp:a3f32886147efd65": {
-      "first_seen": "2026-11-14",
-      "last_seen": "2026-11-14",
-      "company": "Capgemini Engineering",
-      "role": "QA Automation Engineer",
-      "job_id": "a21a812fa71468842d557777",
-      "sources": [
-        "linkedin"
-      ]
-    },
     "fp:a59a4a3c20a6bc3e": {
       "first_seen": "2026-11-30",
       "last_seen": "2026-11-30",
@@ -896,16 +886,6 @@
       "company": "Scoutit",
       "role": "Data Analyst",
       "job_id": "f5c7dd57050af9c1e8ca97df",
-      "sources": [
-        "linkedin"
-      ]
-    },
-    "fp:b66e61bfa0b1a179": {
-      "first_seen": "2026-11-14",
-      "last_seen": "2026-11-14",
-      "company": "Shodh AI",
-      "role": "AI/ML Engineer \u2014 Generative AI & LLMs",
-      "job_id": "bd425a36b73392c1ae137675",
       "sources": [
         "linkedin"
       ]
@@ -1128,16 +1108,6 @@
       "job_id": "260598d6aca0502f65cf635b",
       "sources": [
         "hn_whos_hiring"
-      ]
-    },
-    "fp:e6d5dc87fdb4dc9c": {
-      "first_seen": "2026-11-14",
-      "last_seen": "2026-11-14",
-      "company": "Fullstack Talents | IT Talent Solutions",
-      "role": "AI Engineer \u2013 Own the Agentic AI Core | Python & TypeScript | Stockholm Startup | \u20ac110k + Equity",
-      "job_id": "eb6896af82ee955317e69c6f",
-      "sources": [
-        "linkedin"
       ]
     },
     "fp:e71b6f3f38de3b01": {
