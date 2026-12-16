@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-15T03:31:39",
+  "updated": "2026-12-16T03:32:01",
   "entries": {
     "017c040d9761ad9d21081b1b": {},
     "03142fe3103fafe884e5ef45": {},
@@ -318,6 +318,16 @@
       "job_id": "d8d8e2c903fc75777b5bc453",
       "sources": [
         "lever"
+      ]
+    },
+    "fp:47727de47a137826": {
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "company": "Affiliate Group",
+      "role": "Software Engineer & Data Analyst",
+      "job_id": "58713f295b9905bae88eb673",
+      "sources": [
+        "hn_whos_hiring"
       ]
     },
     "fp:49904dd15ba46fba": {
@@ -1060,16 +1070,6 @@
         "lever"
       ]
     },
-    "fp:dcb0c62a0816addb": {
-      "first_seen": "2026-11-15",
-      "last_seen": "2026-11-15",
-      "company": "Early-stage Startup",
-      "role": "Software Engineer & Data Analyst",
-      "job_id": "fc791cdced289b1d3507f266",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
     "fp:dcf40a945fa60657": {
       "first_seen": "2026-11-28",
       "last_seen": "2026-11-28",
@@ -1138,6 +1138,16 @@
       "job_id": "cee5bd4c6661c2fb4c55401d",
       "sources": [
         "hn_whos_hiring"
+      ]
+    },
+    "fp:ea2a1b912c10768c": {
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "company": "Scoutit",
+      "role": "Data Analyst",
+      "job_id": "66f2c3507b3cdb1a17906d23",
+      "sources": [
+        "linkedin"
       ]
     },
     "fp:ea3f7e7a11e5b80f": {
