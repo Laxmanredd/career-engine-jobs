@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-17T03:31:49",
+  "updated": "2026-12-18T03:31:56",
   "entries": {
     "017c040d9761ad9d21081b1b": {},
     "03142fe3103fafe884e5ef45": {},
@@ -266,16 +266,6 @@
       "company": "half radiation llc",
       "role": "offensive security / red team engineer (full-time or fractional)",
       "job_id": "10dbef15a9806ba3246d1585",
-      "sources": [
-        "hn_whos_hiring"
-      ]
-    },
-    "fp:42341e3472f4dc26": {
-      "first_seen": "2026-11-17",
-      "last_seen": "2026-11-17",
-      "company": "Erica Holloway",
-      "role": "Talent Sourcer",
-      "job_id": "4d79b74a639d4c77e2e1d7ef",
       "sources": [
         "hn_whos_hiring"
       ]
@@ -858,6 +848,16 @@
       "job_id": "a32f77d064e404ce964538b6",
       "sources": [
         "hn_whos_hiring"
+      ]
+    },
+    "fp:b1b1fbf257125afb": {
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "company": "notion",
+      "role": "Software Engineering Intern, Full Stack (Summer 2027)",
+      "job_id": "66be3a80e72ba828c4b0ffa4",
+      "sources": [
+        "ashby"
       ]
     },
     "fp:b1c96270cf9369b8": {
