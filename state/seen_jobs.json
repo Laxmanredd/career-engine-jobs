@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-18T03:31:56",
+  "updated": "2026-12-19T03:32:08",
   "entries": {
     "017c040d9761ad9d21081b1b": {},
     "03142fe3103fafe884e5ef45": {},
@@ -91,8 +91,8 @@
       ]
     },
     "fp:0c55bcb46bc4c3b6": {
-      "first_seen": "2026-11-18",
-      "last_seen": "2026-11-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
       "company": "notion",
       "role": "Market Researcher",
       "job_id": "ea605db7d8f49326f43c637a",
@@ -180,6 +180,16 @@
         "linkedin"
       ]
     },
+    "fp:2878c6a869757aa8": {
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "company": "HuntingCube",
+      "role": "Data Analyst",
+      "job_id": "0f861b93009e1a5f54fe5720",
+      "sources": [
+        "linkedin"
+      ]
+    },
     "fp:2d021a214a8a00c6": {
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
@@ -258,6 +268,16 @@
       "job_id": "d2fa955721d1ab3c55d9e237",
       "sources": [
         "lever"
+      ]
+    },
+    "fp:3fada8c49df4d587": {
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "company": "Unknown",
+      "role": "Software Engineer Artificial Intelligence And Machine Learning",
+      "job_id": "9b84164ee96febc166d69f8f",
+      "sources": [
+        "linkedin"
       ]
     },
     "fp:41d2d161a48c18ea": {
@@ -800,6 +820,16 @@
         "hn_whos_hiring"
       ]
     },
+    "fp:a5e876cc08f0f97c": {
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "company": "Evlo AI",
+      "role": "Data Analyst",
+      "job_id": "c6c183baf062984c8f44cdaf",
+      "sources": [
+        "linkedin"
+      ]
+    },
     "fp:a67093ae0426ebcc": {
       "first_seen": "2026-12-11",
       "last_seen": "2026-12-11",
@@ -838,6 +868,16 @@
       "job_id": "e68f834d47abb28b66c5c40c",
       "sources": [
         "hn_whos_hiring"
+      ]
+    },
+    "fp:adf47a5778704fe3": {
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "company": "Sony India Software Centre",
+      "role": "SDET",
+      "job_id": "3147579d59940551e6e9ffb2",
+      "sources": [
+        "linkedin"
       ]
     },
     "fp:afa285f2d120a96b": {
@@ -1068,6 +1108,16 @@
       "job_id": "d46285080e312b9d19e5a3ab",
       "sources": [
         "lever"
+      ]
+    },
+    "fp:dbd9a182d10e6748": {
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "company": "scaleai",
+      "role": "Machine Learning Engineer, Public Sector",
+      "job_id": "2692808f629cb21c187986bb",
+      "sources": [
+        "greenhouse"
       ]
     },
     "fp:dcf40a945fa60657": {
