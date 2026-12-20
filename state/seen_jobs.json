@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-19T03:32:08",
+  "updated": "2026-12-20T03:31:59",
   "entries": {
     "017c040d9761ad9d21081b1b": {},
     "03142fe3103fafe884e5ef45": {},
@@ -500,16 +500,6 @@
         "ashby"
       ]
     },
-    "fp:6a405f92fbfcb929": {
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19",
-      "company": "MailerMen",
-      "role": "AI / Machine Learning Engineer",
-      "job_id": "356895d2f3ac5dfd30f696bc",
-      "sources": [
-        "linkedin"
-      ]
-    },
     "fp:6c7515f22abd1fc6": {
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-12",
@@ -901,8 +891,8 @@
       ]
     },
     "fp:b1c96270cf9369b8": {
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
       "company": "Capgemini Engineering",
       "role": "Test Automation Engineer",
       "job_id": "985fb23d8a7321a64a434f82",
@@ -1308,16 +1298,6 @@
       "job_id": "3737f1e7d6db64a6edbc6681",
       "sources": [
         "lever"
-      ]
-    },
-    "fp:fc1e4c87dfa36806": {
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19",
-      "company": "MailerMen",
-      "role": "AI / Machine Learning Engineer",
-      "job_id": "fd65c5bf00b10bbe5bd95f4a",
-      "sources": [
-        "linkedin"
       ]
     },
     "fp:fd4e52e967c36130": {
