@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-21T03:32:02",
+  "updated": "2026-12-22T03:31:54",
   "entries": {
     "017c040d9761ad9d21081b1b": {},
     "03142fe3103fafe884e5ef45": {},
@@ -168,16 +168,6 @@
       "job_id": "9340534eee1fb8b7b3623960",
       "sources": [
         "hn_whos_hiring"
-      ]
-    },
-    "fp:25cc6b2237d90fe1": {
-      "first_seen": "2026-11-21",
-      "last_seen": "2026-11-21",
-      "company": "Evlo AI",
-      "role": "Business Data Analyst",
-      "job_id": "66d55a74de96c9908d165c84",
-      "sources": [
-        "linkedin"
       ]
     },
     "fp:2878c6a869757aa8": {
@@ -420,16 +410,6 @@
         "ashby"
       ]
     },
-    "fp:57d5d83519b6368e": {
-      "first_seen": "2026-11-21",
-      "last_seen": "2026-11-21",
-      "company": "ThinkerMesh",
-      "role": "Applied Machine Learning Engineer",
-      "job_id": "39d0b651e376179d98b970d8",
-      "sources": [
-        "linkedin"
-      ]
-    },
     "fp:57dc94271fb7823d": {
       "first_seen": "2026-11-26",
       "last_seen": "2026-11-26",
@@ -521,8 +501,8 @@
       ]
     },
     "fp:74bc44b3e9ec466d": {
-      "first_seen": "2026-11-21",
-      "last_seen": "2026-11-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
       "company": "parallelwireless",
       "role": "PHY SW Engineer - 12 Month Internship (July 2027)",
       "job_id": "ed0fedb66e6959a2d95108a2",
@@ -950,6 +930,16 @@
         "hn_whos_hiring"
       ]
     },
+    "fp:b6e0c3bbf6092ee7": {
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "company": "resend",
+      "role": " Data Engineer",
+      "job_id": "809e48c6272305ab02f0d566",
+      "sources": [
+        "ashby"
+      ]
+    },
     "fp:bf18bd64e3c616df": {
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
@@ -1100,6 +1090,16 @@
         "lever"
       ]
     },
+    "fp:da4adf3a1f67927f": {
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "company": "resend",
+      "role": "Data Engineer",
+      "job_id": "954fbfc42ab38742f0766fc7",
+      "sources": [
+        "ashby"
+      ]
+    },
     "fp:dbd9a182d10e6748": {
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-19",
@@ -1196,16 +1196,6 @@
       "company": "LodgIQ",
       "role": "Machine Learning Engineer",
       "job_id": "f78e35218ae4c87d7b2633d5",
-      "sources": [
-        "linkedin"
-      ]
-    },
-    "fp:ebe2187db6ad7cf5": {
-      "first_seen": "2026-11-21",
-      "last_seen": "2026-11-21",
-      "company": "TerraTern",
-      "role": "Data Analyst",
-      "job_id": "14b4a1abf5400576f2c5b271",
       "sources": [
         "linkedin"
       ]
