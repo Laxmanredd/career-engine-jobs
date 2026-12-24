@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-23T03:31:51",
+  "updated": "2026-12-24T03:32:03",
   "entries": {
     "017c040d9761ad9d21081b1b": {},
     "03142fe3103fafe884e5ef45": {},
@@ -376,6 +376,16 @@
       "company": "notion",
       "role": "GTM Recruiter, Singapore",
       "job_id": "f040a95497a3bf7dd87a326d",
+      "sources": [
+        "ashby"
+      ]
+    },
+    "fp:52d25599680a5814": {
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "company": "linear",
+      "role": "Product Support Specialist, Singapore",
+      "job_id": "36d538f06da790b29d53a9d3",
       "sources": [
         "ashby"
       ]
