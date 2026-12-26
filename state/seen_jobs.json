@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-25T03:32:12",
+  "updated": "2026-12-26T03:32:03",
   "entries": {
     "fp:0335abfab377c263": {
       "first_seen": "2026-12-25",
@@ -80,6 +80,16 @@
       "job_id": "9340534eee1fb8b7b3623960",
       "sources": [
         "hn_whos_hiring"
+      ]
+    },
+    "fp:2a2e3cc8ec11bf6b": {
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "company": "MailerMen",
+      "role": "AI / Machine Learning Engineer",
+      "job_id": "bbca23aa1206c8d05cec6c7c",
+      "sources": [
+        "linkedin"
       ]
     },
     "fp:2d021a214a8a00c6": {
@@ -300,6 +310,16 @@
       "job_id": "ed0fedb66e6959a2d95108a2",
       "sources": [
         "lever"
+      ]
+    },
+    "fp:7525777a43805526": {
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "company": "Transaction Network Services (TNS)",
+      "role": "Quality Assurance Engineer - Test Automation",
+      "job_id": "3c82e23bfbc77dbedbcfdee6",
+      "sources": [
+        "linkedin"
       ]
     },
     "fp:76fedf61c0f2b29c": {
