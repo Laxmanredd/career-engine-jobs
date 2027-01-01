@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-31T03:31:56",
+  "updated": "2027-01-01T03:31:42",
   "entries": {
     "fp:0335abfab377c263": {
       "first_seen": "2026-12-25",
@@ -150,6 +150,26 @@
       "job_id": "d2fa955721d1ab3c55d9e237",
       "sources": [
         "lever"
+      ]
+    },
+    "fp:3e11761a109c6876": {
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "company": "Wipro",
+      "role": "DATA ANALYST L4",
+      "job_id": "454341777d949425eb8ec704",
+      "sources": [
+        "linkedin"
+      ]
+    },
+    "fp:3f0110b55cd7e7c6": {
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "company": "KeyValue",
+      "role": "Machine Learning Engineer",
+      "job_id": "18825eb190d3f549fd14af0e",
+      "sources": [
+        "linkedin"
       ]
     },
     "fp:3fada8c49df4d587": {
@@ -410,6 +430,16 @@
       "job_id": "962b742817a390f4ccb15864",
       "sources": [
         "lever"
+      ]
+    },
+    "fp:9121b62a368cf786": {
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "company": "Wipro",
+      "role": "DATA ANALYST L3",
+      "job_id": "c6c371ab9ab766e75f7c9348",
+      "sources": [
+        "linkedin"
       ]
     },
     "fp:9283828754100f6f": {
